@@ -1,5 +1,7 @@
 # Bancada — Física & Engenharia Eletrônica
 
+![Bancada de Estudos](screenshots/home.png)
+
 Site pessoal de estudo e consulta. Conteúdo: Matemática, Física, Engenharia Eletrônica, Fundamentos Complementares e a área "Aplicações Stella".
 
 Autor: Edelvan Chagas
